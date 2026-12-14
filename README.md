@@ -8,7 +8,7 @@ rasio fasilitas kesehatan per 10.000 penduduk pada tiap kecamatan dan area cakup
 layanan (buffer 2 km).
 
 ## Link Demo
-(isi dengan URL GitHub Pages, contoh: https://USERNAME.github.io/webgis-faskes-surabaya/)
+https://arifkyahmad.github.io/webgis-faskes-surabaya/
 
 ## Fitur
 - Dua basemap (OpenStreetMap dan Carto Terang)
@@ -48,4 +48,5 @@ data/
 Data OpenStreetMap dikontribusikan sukarelawan sehingga kelengkapannya bervariasi.
 
 ## Penulis
-(isi nama dan NIM)
+Nur Arifky Maulidhani Ahmad 3125600023 D4 IT A 25
+
